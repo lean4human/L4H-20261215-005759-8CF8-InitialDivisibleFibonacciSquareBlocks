@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Length 1 is a member since every integer is divisible by one; length 137 is the last listed term and length 4, the first excluded length, has no block in a full period.",
+      "clause": "source-claim",
+      "conclusion": "hasBlock k holds if and only if k is in the list, which encodes both membership and exclusion as the entry's sorted list of all terms up to 137 does.",
+      "definitions": "fibBlock i k is the sum of the squares of the k Fibonacci numbers starting at index i, and hasBlock k says k is positive and divides such a sum for some starting index at least one, which is the qualifying block of the entry. The list is the literal sequence of the sixty two data terms.",
+      "dependencies": "Only Nat.fib, finite sums and divisibility from Mathlib. A proof needs the period reduction of line 7 to decide non membership in finitely many steps.",
+      "hypotheses": "Only the range bounds 1 and 137, which are the first and last data terms. No other hypothesis appears in the entry for the data.",
+      "nonvacuity": "Both sides are exercised: sixty two lengths have blocks and seventy five do not, and I checked each by computation, so the biconditional is a genuine finite claim.",
+      "quantifiers": "Universal over every length k from 1 to 137, with the existential starting index inside hasBlock, matching some i in the name line and covering both members and non members.",
+      "scope_and_credit": "The target covers the data lines only. The source and credit name Ctibor O. Zizka as author of revision 15, which matches the author line of the entry; the edition gives no proof, so no prior solution role is needed.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "28d022c504d2709ede6118a08f0c717b8381262ebe52c97df6060e45308f0984",
+  "repository": "lean4human/L4H-20261215-005759-8CF8-InitialDivisibleFibonacciSquareBlocks",
+  "reviewer_operation": "site-review-OKmJFy9qgepQyJxcOKZfTXtYO9G_-q3-X6zs_U6sdS0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Lines 2 to 4 with the name line make one clause: for every length from 1 to 137, a qualifying block exists exactly for the listed lengths. The Lean target is this biconditional over the whole range.",
+  "source_digest": "319d6eeb65641ad83e04ebdc9668ff6dfbe9553a02bc22dc2b94fbae4874afef",
+  "target_id": "proposition"
+}
