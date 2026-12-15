@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-005759-8CF8-InitialDivisibleFibonacciSquareBlocks",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e6139f65cd615e56be6db1a466852f8921c6f88e76c1d733c9a17d6cd75fd13c",
+      "source": {
+        "revision": "20db9ace6e5a79ac3e8b77e88065bf3fcc60b4f2",
+        "path": "README.md",
+        "sha256": "319d6eeb65641ad83e04ebdc9668ff6dfbe9553a02bc22dc2b94fbae4874afef",
+        "authors": [
+          "Ctibor O. Zizka"
+        ],
+        "locator": "Initial terms through one hundred thirty seven, lines 2 to 4",
+        "prior_credit": "OEIS A403235, revision fifteen, December 2026. The entry lists Ctibor O. Zizka as its author."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $1\\le k\\le137$, a block of length $k$ has square sum divisible by $k$ exactly for these lengths: 1, 2, 3, 5, 7, 10, 11, 12, 13, 15, 17, 19, 23, 24, 25, 26, 29, 31, 34, 35, 36, 37, 41, 43, 47, 48, 50, 53, 59, 60, 61, 67, 71, 72, 73, 74, 75, 79, 83, 89, 91, 93, 96, 97, 101, 103, 105, 106, 107, 108, 109, 110, 113, 119, 120, 122, 125, 127, 129, 130, 131, 137.",
+          "title": "Initial lengths admitting divisible sums of Fibonacci squares",
+          "value": "The list asserts both membership and the absence of every skipped length in its range."
+        },
+        "zh": {
+          "statement": "在 $1\\le k\\le137$ 的范围内，存在平方和可被长度 $k$ 整除的区间，当且仅当 $k$ 属于以下列表：1, 2, 3, 5, 7, 10, 11, 12, 13, 15, 17, 19, 23, 24, 25, 26, 29, 31, 34, 35, 36, 37, 41, 43, 47, 48, 50, 53, 59, 60, 61, 67, 71, 72, 73, 74, 75, 79, 83, 89, 91, 93, 96, 97, 101, 103, 105, 106, 107, 108, 109, 110, 113, 119, 120, 122, 125, 127, 129, 130, 131, 137。",
+          "title": "斐波那契平方和可被长度整除的初始项",
+          "value": "这一初始段同时给出入选的长度和整个范围内被排除的长度。"
+        }
+      }
+    }
+  }
 }
