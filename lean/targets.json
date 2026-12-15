@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e6139f65cd615e56be6db1a466852f8921c6f88e76c1d733c9a17d6cd75fd13c",
-      "source": {
-        "revision": "20db9ace6e5a79ac3e8b77e88065bf3fcc60b4f2",
-        "path": "README.md",
-        "sha256": "319d6eeb65641ad83e04ebdc9668ff6dfbe9553a02bc22dc2b94fbae4874afef",
-        "authors": [
-          "Ctibor O. Zizka"
-        ],
-        "locator": "Initial terms through one hundred thirty seven, lines 2 to 4",
-        "prior_credit": "OEIS A403235, revision fifteen, December 2026. The entry lists Ctibor O. Zizka as its author."
-      },
       "reading": {
         "en": {
           "statement": "For $1\\le k\\le137$, a block of length $k$ has square sum divisible by $k$ exactly for these lengths: 1, 2, 3, 5, 7, 10, 11, 12, 13, 15, 17, 19, 23, 24, 25, 26, 29, 31, 34, 35, 36, 37, 41, 43, 47, 48, 50, 53, 59, 60, 61, 67, 71, 72, 73, 74, 75, 79, 83, 89, 91, 93, 96, 97, 101, 103, 105, 106, 107, 108, 109, 110, 113, 119, 120, 122, 125, 127, 129, 130, 131, 137.",
@@ -35,7 +23,43 @@
           "title": "斐波那契平方和可被长度整除的初始项",
           "value": "这一初始段同时给出入选的长度和整个范围内被排除的长度。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Length one is present, length four is absent, and the upper endpoint is included.",
+        "correspondence": {
+          "conclusion": "For $1\\le k\\le137$, a block of length $k$ has square sum divisible by $k$ exactly for these lengths: 1, 2, 3, 5, 7, 10, 11, 12, 13, 15, 17, 19, 23, 24, 25, 26, 29, 31, 34, 35, 36, 37, 41, 43, 47, 48, 50, 53, 59, 60, 61, 67, 71, 72, 73, 74, 75, 79, 83, 89, 91, 93, 96, 97, 101, 103, 105, 106, 107, 108, 109, 110, 113, 119, 120, 122, 125, 127, 129, 130, 131, 137.",
+          "correspondence": "Checking a full period for each length tests the complement of the list as well as the entries.",
+          "definitions": "Let $F_0=0$, $F_1=1$ and $F_{j+2}=F_{j+1}+F_j$. A qualifying block has positive length $k$, starts at $i\\ge1$ and satisfies $k\\mid\\sum_{j=0}^{k-1}F_{i+j}^2$.",
+          "hypotheses": "Let $F_0=0$, $F_1=1$ and $F_{j+2}=F_{j+1}+F_j$. A qualifying block has positive length $k$, starts at $i\\ge1$ and satisfies $k\\mid\\sum_{j=0}^{k-1}F_{i+j}^2$.",
+          "reviewer": "site-review-OKmJFy9qgepQyJxcOKZfTXtYO9G_-q3-X6zs_U6sdS0",
+          "scope": "Initial terms through one hundred thirty seven, lines 2 to 4",
+          "source_statement": "1,2,3,5,7,10,11,12,13,15,17,19"
+        },
+        "dependencies": "The Fibonacci recurrence, sums over finite ranges, natural divisibility and modular residues.",
+        "domains": "Natural Fibonacci indices and positive block lengths. Finite sums use offsets starting at zero.",
+        "evidence": {
+          "audit_sha256": "accfa6b86469539ce43ec6e692b967729a82617e18b7ae8a7873f1a0559adc2c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "28d022c504d2709ede6118a08f0c717b8381262ebe52c97df6060e45308f0984"
+        },
+        "nonvacuity": "The block starting at the first index with length two has two unit terms. Length four supplies a test of exclusion.",
+        "preparer": "site-publication-20db9ace6e5a79ac3e8b77e88065bf3fcc60b4f2",
+        "reviewer": "site-review-OKmJFy9qgepQyJxcOKZfTXtYO9G_-q3-X6zs_U6sdS0",
+        "source_sha256": "319d6eeb65641ad83e04ebdc9668ff6dfbe9553a02bc22dc2b94fbae4874afef",
+        "target_digest": "e6139f65cd615e56be6db1a466852f8921c6f88e76c1d733c9a17d6cd75fd13c"
+      },
+      "source": {
+        "authors": [
+          "Ctibor O. Zizka"
+        ],
+        "locator": "Initial terms through one hundred thirty seven, lines 2 to 4",
+        "path": "README.md",
+        "prior_credit": "OEIS A403235, revision fifteen, December 2026. The entry lists Ctibor O. Zizka as its author.",
+        "revision": "20db9ace6e5a79ac3e8b77e88065bf3fcc60b4f2",
+        "sha256": "319d6eeb65641ad83e04ebdc9668ff6dfbe9553a02bc22dc2b94fbae4874afef"
+      },
+      "state": "ready",
+      "target_digest": "e6139f65cd615e56be6db1a466852f8921c6f88e76c1d733c9a17d6cd75fd13c"
     }
   }
 }

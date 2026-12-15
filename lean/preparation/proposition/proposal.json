@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "%S A403235 1,2,3,5,7,10,11,12,13,15,17,19,23,24,25,26,29,31,34,35,36,37,41,43,\n%T A403235 47,48,50,53,59,60,61,67,71,72,73,74,75,79,83,89,91,93,96,97,101,103,\n%U A403235 105,106,107,108,109,110,113,119,120,122,125,127,129,130,131,137",
+      "id": "source-claim",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ k : ℕ, 1 ≤ k → k ≤ 137 →\n    (hasBlock k ↔ k ∈ ([1, 2, 3, 5, 7, 10, 11, 12, 13, 15, 17, 19, 23, 24, 25, 26, 29, 31, 34, 35, 36, 37, 41, 43, 47, 48, 50, 53, 59, 60, 61, 67, 71, 72, 73, 74, 75, 79, 83, 89, 91, 93, 96, 97, 101, 103, 105, 106, 107, 108, 109, 110, 113, 119, 120, 122, 125, 127, 129, 130, 131, 137] : List ℕ))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-20db9ace6e5a79ac3e8b77e88065bf3fcc60b4f2",
+  "reading": {
+    "en": {
+      "contribution": "Checking a full period for each length tests the complement of the list as well as the entries.",
+      "credit": "OEIS A403235, revision fifteen, December 2026. The entry lists Ctibor O. Zizka as its author.",
+      "motivation": "The list asserts both membership and the absence of every skipped length in its range.",
+      "statement": "For $1\\le k\\le137$, a block of length $k$ has square sum divisible by $k$ exactly for these lengths: 1, 2, 3, 5, 7, 10, 11, 12, 13, 15, 17, 19, 23, 24, 25, 26, 29, 31, 34, 35, 36, 37, 41, 43, 47, 48, 50, 53, 59, 60, 61, 67, 71, 72, 73, 74, 75, 79, 83, 89, 91, 93, 96, 97, 101, 103, 105, 106, 107, 108, 109, 110, 113, 119, 120, 122, 125, 127, 129, 130, 131, 137.",
+      "title": "Initial lengths admitting divisible sums of Fibonacci squares"
+    },
+    "zh": {
+      "contribution": "对每个长度检查完整周期，同时核对所列各项和跳过的长度。",
+      "credit": "整数数列在线百科全书 A403235，二〇二六年十二月第十五版，条目作者为 Ctibor O. Zizka。",
+      "motivation": "这一初始段同时给出入选的长度和整个范围内被排除的长度。",
+      "statement": "在 $1\\le k\\le137$ 的范围内，存在平方和可被长度 $k$ 整除的区间，当且仅当 $k$ 属于以下列表：1, 2, 3, 5, 7, 10, 11, 12, 13, 15, 17, 19, 23, 24, 25, 26, 29, 31, 34, 35, 36, 37, 41, 43, 47, 48, 50, 53, 59, 60, 61, 67, 71, 72, 73, 74, 75, 79, 83, 89, 91, 93, 96, 97, 101, 103, 105, 106, 107, 108, 109, 110, 113, 119, 120, 122, 125, 127, 129, 130, 131, 137。",
+      "title": "斐波那契平方和可被长度整除的初始项"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-005759-8CF8-InitialDivisibleFibonacciSquareBlocks",
+  "review_scope": {
+    "boundary_cases": "Length one is present, length four is absent, and the upper endpoint is included.",
+    "correspondence": {
+      "conclusion": "For $1\\le k\\le137$, a block of length $k$ has square sum divisible by $k$ exactly for these lengths: 1, 2, 3, 5, 7, 10, 11, 12, 13, 15, 17, 19, 23, 24, 25, 26, 29, 31, 34, 35, 36, 37, 41, 43, 47, 48, 50, 53, 59, 60, 61, 67, 71, 72, 73, 74, 75, 79, 83, 89, 91, 93, 96, 97, 101, 103, 105, 106, 107, 108, 109, 110, 113, 119, 120, 122, 125, 127, 129, 130, 131, 137.",
+      "correspondence": "Checking a full period for each length tests the complement of the list as well as the entries.",
+      "definitions": "Let $F_0=0$, $F_1=1$ and $F_{j+2}=F_{j+1}+F_j$. A qualifying block has positive length $k$, starts at $i\\ge1$ and satisfies $k\\mid\\sum_{j=0}^{k-1}F_{i+j}^2$.",
+      "hypotheses": "Let $F_0=0$, $F_1=1$ and $F_{j+2}=F_{j+1}+F_j$. A qualifying block has positive length $k$, starts at $i\\ge1$ and satisfies $k\\mid\\sum_{j=0}^{k-1}F_{i+j}^2$.",
+      "reviewer": "site-review-OKmJFy9qgepQyJxcOKZfTXtYO9G_-q3-X6zs_U6sdS0",
+      "scope": "Initial terms through one hundred thirty seven, lines 2 to 4",
+      "source_statement": "1,2,3,5,7,10,11,12,13,15,17,19"
+    },
+    "dependencies": "The Fibonacci recurrence, sums over finite ranges, natural divisibility and modular residues.",
+    "domains": "Natural Fibonacci indices and positive block lengths. Finite sums use offsets starting at zero.",
+    "nonvacuity": "The block starting at the first index with length two has two unit terms. Length four supplies a test of exclusion.",
+    "preparer": "site-publication-20db9ace6e5a79ac3e8b77e88065bf3fcc60b4f2",
+    "reviewer": "site-review-OKmJFy9qgepQyJxcOKZfTXtYO9G_-q3-X6zs_U6sdS0",
+    "source_sha256": "319d6eeb65641ad83e04ebdc9668ff6dfbe9553a02bc22dc2b94fbae4874afef",
+    "target_digest": "e6139f65cd615e56be6db1a466852f8921c6f88e76c1d733c9a17d6cd75fd13c"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ctibor O. Zizka"
+    ],
+    "locator": "Initial terms through one hundred thirty seven, lines 2 to 4",
+    "path": "README.md",
+    "prior_credit": "OEIS A403235, revision fifteen, December 2026. The entry lists Ctibor O. Zizka as its author.",
+    "revision": "20db9ace6e5a79ac3e8b77e88065bf3fcc60b4f2",
+    "sha256": "319d6eeb65641ad83e04ebdc9668ff6dfbe9553a02bc22dc2b94fbae4874afef"
+  },
+  "source_digest": "319d6eeb65641ad83e04ebdc9668ff6dfbe9553a02bc22dc2b94fbae4874afef",
+  "sources": {
+    "README.md": {
+      "sha256": "319d6eeb65641ad83e04ebdc9668ff6dfbe9553a02bc22dc2b94fbae4874afef"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef fibBlock (i k : ℕ) : ℕ :=\n  ∑ j ∈ Finset.range k, Nat.fib (i + j) ^ 2\n\ndef hasBlock (k : ℕ) : Prop :=\n  1 ≤ k ∧ ∃ i : ℕ, 1 ≤ i ∧ k ∣ fibBlock i k\n\ndef wishpool_target_prop : Prop :=\n  ∀ k : ℕ, 1 ≤ k → k ≤ 137 →\n    (hasBlock k ↔ k ∈ ([1, 2, 3, 5, 7, 10, 11, 12, 13, 15, 17, 19, 23, 24, 25, 26, 29, 31, 34, 35, 36, 37, 41, 43, 47, 48, 50, 53, 59, 60, 61, 67, 71, 72, 73, 74, 75, 79, 83, 89, 91, 93, 96, 97, 101, 103, 105, 106, 107, 108, 109, 110, 113, 119, 120, 122, 125, 127, 129, 130, 131, 137] : List ℕ))\n",
+    "state": "preparing",
+    "target_digest": "e6139f65cd615e56be6db1a466852f8921c6f88e76c1d733c9a17d6cd75fd13c"
+  },
+  "target_id": "proposition"
+}
